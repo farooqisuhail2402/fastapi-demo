@@ -60,5 +60,5 @@ def remove_product(product_id: int):
         raise HTTPException(404, "Product not found")
 
     return {
-        "message": "Deleted successfully"
+        "message": "Product deleted successfully"
     }
