@@ -15,11 +15,7 @@ def get_product(product_id: int):
 def create_product(name: str, price: float):
     global next_id
 
-    product = Product(
-        id=next_id,
-        name=name,
-        price=price
-    )
+    product = Product(id=next_id, name=name, price=price)
 
     products[next_id] = product
     next_id += 1

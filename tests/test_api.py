@@ -9,18 +9,13 @@ def test_health():
     response = client.get("/health")
 
     assert response.status_code == 200
-    assert response.json() == {
-        "status": "UP"
-    }
+    assert response.json() == {"status": "UP"}
 
 
 def test_create_product():
     response = client.post(
         "/products",
-        json={
-            "name": "Laptop",
-            "price": 65000
-        },
+        json={"name": "Laptop", "price": 65000},
     )
 
     assert response.status_code == 201
